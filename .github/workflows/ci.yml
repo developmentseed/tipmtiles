@@ -13,7 +13,7 @@ env:
 
 jobs:
   tests:
-    runs-on: ubuntu
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         python-version:
