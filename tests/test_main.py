@@ -1,4 +1,4 @@
-"""Test thatchertiler.main.app."""
+"""Test tipmtiles.main.app."""
 
 
 def test_health(app):

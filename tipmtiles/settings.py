@@ -7,14 +7,14 @@ from pydantic_settings import BaseSettings
 class ApiSettings(BaseSettings):
     """API settings"""
 
-    name: str = "thatchertiler"
+    name: str = "tipmtiles"
     cors_origins: str = "*"
     cachecontrol: str = "public, max-age=3600"
     root_path: str = ""
     debug: bool = False
 
     model_config = {
-        "env_prefix": "THATCHERTILER_API_",
+        "env_prefix": "TIPMTILES_API_",
         "env_file": ".env",
         "extra": "ignore",
     }

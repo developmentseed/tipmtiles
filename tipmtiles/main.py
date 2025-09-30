@@ -3,8 +3,8 @@
 from fastapi import FastAPI
 from starlette.middleware.cors import CORSMiddleware
 
-from thatchertiler.factory import TilerFactory
-from thatchertiler.settings import ApiSettings
+from tipmtiles.factory import TilerFactory
+from tipmtiles.settings import ApiSettings
 
 settings = ApiSettings()
 

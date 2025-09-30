@@ -6,15 +6,15 @@ Issues and pull requests are more than welcome.
 
 ```bash
 python -m pip install pip -U
-git clone https://github.com/developmentseed/thatchertiler.git
-cd thatchertiler
+git clone https://github.com/developmentseed/tipmtiles.git
+cd tipmtiles
 python -m pip install -e ".[test,dev]"
 ```
 
 You can then run the tests with the following command:
 
 ```sh
-python -m pytest --cov thatchertiler --cov-report term-missing -s -vv
+python -m pytest --cov tipmtiles --cov-report term-missing -s -vv
 ```
 
 ### pre-commit

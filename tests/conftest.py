@@ -15,13 +15,13 @@ def set_env(monkeypatch):
     monkeypatch.setenv("AWS_REGION", "us-west-2")
     monkeypatch.delenv("AWS_PROFILE", raising=False)
     monkeypatch.setenv("AWS_CONFIG_FILE", "/tmp/noconfigheere")
-    monkeypatch.setenv("THATCHERTILER_API_CACHECONTROL", "private, max-age=3600")
+    monkeypatch.setenv("TIPMTILES_API_CACHECONTROL", "private, max-age=3600")
 
 
 @pytest.fixture(autouse=True)
 def app(set_env) -> TestClient:
     """Create App."""
-    from thatchertiler.main import app
+    from tipmtiles.main import app
 
     return TestClient(app)
 

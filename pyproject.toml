@@ -1,6 +1,6 @@
 [project]
-name = "thatchertiler"
-description = "ThatcherTiler: expect some features to be dropped. A lightweight tiles server based on PMTiles format."
+name = "tipmtiles"
+description = "tipmtiles: expect some features to be dropped. A lightweight tiles server based on PMTiles format."
 readme = "README.md"
 requires-python = ">=3.8"
 license = {file = "LICENSE"}
@@ -36,7 +36,7 @@ requires = ["flit>=3.2,<4"]
 build-backend = "flit_core.buildapi"
 
 [tool.flit.module]
-name = "thatchertiler"
+name = "tipmtiles"
 
 [tool.flit.sdist]
 exclude = [
@@ -60,7 +60,7 @@ exclude_lines = [
 
 [tool.isort]
 profile = "black"
-known_first_party = ["thatchertiler"]
+known_first_party = ["tipmtiles"]
 known_third_party = ["aiopmtiles"]
 default_section = "THIRDPARTY"
 

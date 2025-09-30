@@ -1,4 +1,4 @@
-"""thatchertiler.factory."""
+"""tipmtiles.factory."""
 
 import abc
 import json
@@ -20,12 +20,19 @@ from starlette.routing import Match, compile_path, replace_params
 from starlette.templating import Jinja2Templates
 from typing_extensions import Annotated
 
-from thatchertiler.model import StyleJSON, TileJSON
-from thatchertiler.routing import EndpointScope
+from tipmtiles.model import StyleJSON, TileJSON
+from tipmtiles.routing import EndpointScope
+
 
 DEFAULT_TEMPLATES = Jinja2Templates(
-    directory="",
-    loader=jinja2.ChoiceLoader([jinja2.PackageLoader(__package__, "templates")]),
+    autoescape=jinja2.select_autoescape(["html", "xml"]),
+    env=jinja2.Environment(
+        loader=jinja2.ChoiceLoader(
+            [
+                jinja2.PackageLoader(__package__, "templates"),
+            ]
+        )
+    ),
 )
 
 tms_data = pathlib.Path(__file__).parent.joinpath("data", "WebMercatorQuad.json")
@@ -76,7 +83,7 @@ def PathParams(url: Annotated[str, Query(description="PMTiles archive URL.")]) -
 
 @dataclass
 class TilerFactory:
-    """thatchertiler endpoint factory."""
+    """tipmtiles endpoint factory."""
 
     path_dependency: Callable[..., str] = PathParams
 
