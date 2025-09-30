@@ -23,7 +23,6 @@ from typing_extensions import Annotated
 from tipmtiles.model import StyleJSON, TileJSON
 from tipmtiles.routing import EndpointScope
 
-
 DEFAULT_TEMPLATES = Jinja2Templates(
     autoescape=jinja2.select_autoescape(["html", "xml"]),
     env=jinja2.Environment(

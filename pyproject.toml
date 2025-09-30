@@ -2,7 +2,7 @@
 name = "tipmtiles"
 description = "tipmtiles: expect some features to be dropped. A lightweight tiles server based on PMTiles format."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.11"
 license = {file = "LICENSE"}
 authors = [
     {name = "Vincent Sarago", email = "vincent@developmentseed.com"},

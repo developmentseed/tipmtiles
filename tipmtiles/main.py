@@ -1,4 +1,4 @@
-"""ThatcherTiler application."""
+"""tipmtiles application."""
 
 from fastapi import FastAPI
 from starlette.middleware.cors import CORSMiddleware
@@ -10,19 +10,13 @@ settings = ApiSettings()
 
 
 app = FastAPI(
-    title="ThatcherTiler",
+    title="TiPMTiles",
     openapi_url="/api",
     docs_url="/api.html",
     root_path=settings.root_path,
     description="""
 
-<p align="center">
-  <img width="500" src="https://user-images.githubusercontent.com/10407788/231709578-04c9ae59-c264-4319-be9d-a70d1bd98a1f.jpg"/>
-  <p align="center">ThatcherTiler: expect some features to be dropped.</p>
-</p>
-
-
-**Source Code**: <a href="https://github.com/developmentseed/thatchertiler" target="_blank">https://github.com/developmentseed/thatchertiler</a>
+**Source Code**: <a href="https://github.com/developmentseed/tipmtiles" target="_blank">https://github.com/developmentseed/tipmtiles</a>
 
     """,
 )
